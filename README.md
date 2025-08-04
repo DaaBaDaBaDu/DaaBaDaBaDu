@@ -1,4 +1,12 @@
-## Hi there 👋
+## Olá, tudo bem? 👋
+
+<h2>Meu nome é Carlos e estou iniciando nesse ramo da programação</h2>
+<p>⚡Estou estudando programação a quase um ano, e pretendo continuar por muitos anos ainda.</p>
+<p>📫Não estou trabalhando como programador nesse momento, mas quero entrar em alguma área relacionada a programação.</p>
+<p>🌱Atualmente eu estou aprendendo Front-end nos cursos da Alura fazendo vários projetos. Além de cursos relacionados ao GitHub também.</p>
+<p>🔭Estou aprendendo e utilizando tecnologias como HTML, CSS e JAVASCRIPT.</p>
+<p>😄Mas também quero aprendender outra linguagens de programação como PYTHON, JAVA, C#.</p>
+
 
 <!--
 **DaaBaDaBaDu/DaaBaDaBaDu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
